@@ -1,1 +1,0 @@
-import{n as e,t}from"./stage.COF5DXI_.js";for(let e of document.querySelectorAll(`.shot canvas`)){let n=t(e);new IntersectionObserver(([e])=>n(e.isIntersecting),{threshold:.5}).observe(e)}var n=document.querySelector(`.clip video`);e||new IntersectionObserver(([e])=>{e.isIntersecting?n.play().catch(()=>{}):n.pause()},{threshold:.5}).observe(n);

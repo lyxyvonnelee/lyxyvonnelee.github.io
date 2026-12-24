@@ -1,0 +1,1 @@
+function e(e){let t,n=()=>{t=new AbortController,e(t.signal)};document.addEventListener(`astro:after-swap`,n),document.addEventListener(`astro:before-swap`,()=>t.abort()),n()}function t(e,t){return e.addEventListener(`abort`,()=>t.disconnect()),t}export{t as n,e as t};
