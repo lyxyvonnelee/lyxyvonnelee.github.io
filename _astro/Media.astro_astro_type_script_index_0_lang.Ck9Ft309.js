@@ -1,0 +1,1 @@
+import{n as e,t}from"./stage.CEIlRgFn.js";import{n,t as r}from"./page.Bq1C76mk.js";r(r=>{for(let i of document.querySelectorAll(`.media :is(canvas, video)`)){let a=i instanceof HTMLCanvasElement?t(i,r):t=>{e||(t?i.play().catch(()=>{}):i.pause())};n(r,new IntersectionObserver(([e])=>a(e.isIntersecting),{threshold:.35})).observe(i)}});
