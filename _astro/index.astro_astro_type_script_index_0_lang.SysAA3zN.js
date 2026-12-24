@@ -1,0 +1,1 @@
+import{t as e}from"./stage.CNWv8KqW.js";import{n as t,t as n}from"./page.Bq1C76mk.js";n(n=>{for(let r of document.querySelectorAll(`.shot canvas`)){let i=e(r,n);t(n,new IntersectionObserver(([e])=>i(e.isIntersecting),{threshold:.5})).observe(r)}});
